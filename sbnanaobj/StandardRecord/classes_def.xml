@@ -358,8 +358,9 @@
    <version ClassVersion="10" checksum="3711015306"/>
   </class>
 
-  <class name="caf::SRQELambda" ClassVersion="12">
-    <version ClassVersion="12" checksum="651063049"/>
+  <class name="caf::SRQELambda" ClassVersion="13">
+   <version ClassVersion="13" checksum="1822839648"/>
+   <version ClassVersion="12" checksum="651063049"/>
   </class>
 
   <!--<class name="caf::SRLorentzVector" /> -->
