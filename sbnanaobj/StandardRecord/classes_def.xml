@@ -51,6 +51,11 @@
    <version ClassVersion="10" checksum="705810055"/>
   </class>
 
+  <class name="caf::SRNuGraphSliceInfo" ClassVersion="13" >
+   <version ClassVersion="13" checksum="2711257956"/>
+   <version ClassVersion="12" checksum="434873519"/>
+  </class>
+
   <class name="caf::SRHit" ClassVersion="10">
    <version ClassVersion="10" checksum="1494967532"/>
   </class>
@@ -77,7 +82,8 @@
    <version ClassVersion="10" checksum="83320005"/>
   </class>
 
-  <class name="caf::SRSlice" ClassVersion="23">
+  <class name="caf::SRSlice" ClassVersion="24">
+   <version ClassVersion="24" checksum="4280559577"/>
    <version ClassVersion="23" checksum="3825810478"/>
    <version ClassVersion="22" checksum="2124497341"/>
    <version ClassVersion="21" checksum="3825441135"/>
@@ -332,7 +338,8 @@
    <version ClassVersion="10" checksum="1010873394"/>
   </class>
 
-  <class name="caf::SRTrigger" ClassVersion="15">
+  <class name="caf::SRTrigger" ClassVersion="16">
+   <version ClassVersion="16" checksum="200062329"/>
    <version ClassVersion="15" checksum="4174763051"/>
    <version ClassVersion="14" checksum="592461663"/>
    <version ClassVersion="13" checksum="1642667704"/>
@@ -451,25 +458,30 @@
   </class>
   <class name="std::vector<caf::SRMatchedCRT>"/>
 
-  <class name="caf::SRTPCPMTBarycenterMatch" ClassVersion="11" >
+  <class name="caf::SRTPCPMTBarycenterMatch" ClassVersion="12" >
+   <version ClassVersion="12" checksum="1226564733"/>
    <version ClassVersion="11" checksum="1199290836"/>
    <version ClassVersion="10" checksum="119776448"/>
   </class>
   <class name="std::vector<caf::SRTPCPMTBarycenterMatch>"/>
 
-  <class name="caf::SRCRTSpacePoint" ClassVersion="10">
+  <class name="caf::SRCRTSpacePoint" ClassVersion="11">
+   <version ClassVersion="11" checksum="1494823436"/>
    <version ClassVersion="10" checksum="3912601582"/>
   </class>
 
-  <class name="caf::SRCRTSpacePointMatch" ClassVersion="10">
+  <class name="caf::SRCRTSpacePointMatch" ClassVersion="11">
+   <version ClassVersion="11" checksum="2257480785"/>
    <version ClassVersion="10" checksum="382456729"/>
   </class>
 
-  <class name="caf::SRSBNDCRTTrack" ClassVersion="10">
+  <class name="caf::SRSBNDCRTTrack" ClassVersion="11">
+   <version ClassVersion="11" checksum="1038334522"/>
    <version ClassVersion="10" checksum="1967800431"/>
   </class>
 
-  <class name="caf::SRSBNDCRTTrackMatch" ClassVersion="10">
+  <class name="caf::SRSBNDCRTTrackMatch" ClassVersion="11">
+   <version ClassVersion="11" checksum="2788704610"/>
    <version ClassVersion="10" checksum="2486605052"/>
   </class>
   
@@ -480,7 +492,8 @@
   <class name="std::vector<caf::SRCRTSpacePoint>" />
   <class name="std::vector<caf::SRSBNDCRTTrack>" />
 
-  <class name="caf::SRSBNDFrameShiftInfo" ClassVersion="10">
+  <class name="caf::SRSBNDFrameShiftInfo" ClassVersion="11">
+   <version ClassVersion="11" checksum="2340993735"/>
    <version ClassVersion="10" checksum="2564414428"/>
   </class>
   <class name="caf::SRSBNDTimingInfo" ClassVersion="10">
