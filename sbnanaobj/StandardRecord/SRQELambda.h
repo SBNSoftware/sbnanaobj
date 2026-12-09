@@ -53,6 +53,8 @@ namespace caf
       float FransEta                   = -999;
       /// FRANS BDT variable FitScore. -999 if not computed.
       float FransFitScore              = -999;
+      /// FRANS BDT Score -999 if not computed.
+      float FransScore              = -999;
 
       /// ID of the first decay-product track (proton or pion candidate) selected by FRANS. -1 if none.
       int   FransTrack1ID              = -1;
