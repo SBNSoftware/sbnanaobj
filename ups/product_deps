@@ -252,7 +252,7 @@ libdir	fq_dir		lib
 #
 ####################################
 product		version		qual	flags		<table_format=2>
-root		v6_28_12	-
+root		v6_30_06	-
 srproxy		v00.44		-
 cetmodules	v3_24_01	-	only_for_build
 end_product_list
@@ -314,6 +314,8 @@ c14:debug	c14:p3915:debug	py3915	-nq-
 c14:prof	c14:p3915:prof	py3915	-nq-
 e26:debug	e26:p3915:debug	py3915	-nq-
 e26:prof	e26:p3915:prof	py3915	-nq-
+e28:debug	e28:p3915:debug	py3915	-nq-
+e28:prof	e28:p3915:prof	py3915	-nq-
 end_qualifier_list
 ####################################
 
