@@ -358,9 +358,9 @@
    <version ClassVersion="10" checksum="3711015306"/>
   </class>
 
-  <class name="caf::SRQELambda" ClassVersion="13">
-   <version ClassVersion="13" checksum="1822839648"/>
-   <version ClassVersion="12" checksum="651063049"/>
+  <class name="caf::SRQELambda" ClassVersion="11">
+   <version ClassVersion="11" checksum="3730859508"/>
+    <version ClassVersion="10" checksum="1822839648"/>
   </class>
 
   <!--<class name="caf::SRLorentzVector" /> -->
@@ -398,7 +398,6 @@
   <class name="std::vector<caf::SRBlip>" />
   <class name="std::vector<caf::SRBlipHitClust>" />
   <class name="std::vector<caf::SRTrueBlip>" />
-  <class name="std::vector<caf::SRQELambda>" />
 
  <class name="caf::SRCRTHitTruth" ClassVersion="10">
   <version ClassVersion="10" checksum="3618232749"/>
