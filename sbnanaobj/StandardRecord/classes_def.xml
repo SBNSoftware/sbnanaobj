@@ -5,7 +5,8 @@
 <!-- art::Wrappers for these products are defined in CAFMaker -->
 
 <lcgdict>
-  <class name="caf::StandardRecord" ClassVersion="16">
+  <class name="caf::StandardRecord" ClassVersion="17">
+   <version ClassVersion="17" checksum="4258387040"/>
    <version ClassVersion="16" checksum="3621177915"/>
    <version ClassVersion="15" checksum="1805006132"/>
    <version ClassVersion="14" checksum="1860171062"/>
@@ -96,7 +97,13 @@
    <version ClassVersion="11" checksum="1429601394"/>
   </class>
 
-  <class name="caf::SROpT0Finder" />
+  <class name="caf::SROpT0Finder" ClassVersion="10">
+   <version ClassVersion="10" checksum="1191492245"/>
+  </class>
+
+  <class name="caf::SRLightCalo" ClassVersion="10">
+   <version ClassVersion="10" checksum="1494722949"/>
+  </class>
 
   <class name="caf::SRSliceRecoBranch" ClassVersion="13">
    <version ClassVersion="13" checksum="4211357366"/>
@@ -182,6 +189,10 @@
    <version ClassVersion="10" checksum="4056415501"/>
   </class>
 
+  <class name="caf::SRTrueDeposit" ClassVersion="10">
+   <version ClassVersion="10" checksum="916262743"/>
+  </class>
+
   <class name="caf::SRTrueParticlePlaneInfo" ClassVersion="11">
    <version ClassVersion="11" checksum="317847253"/>
    <version ClassVersion="10" checksum="1689803547"/>
@@ -203,7 +214,8 @@
    <version ClassVersion="10" checksum="833172973"/>
   </class>
 
-  <class name="caf::SRMeVPrtl" ClassVersion="14">
+  <class name="caf::SRMeVPrtl" ClassVersion="15">
+   <version ClassVersion="15" checksum="1226845203"/>
    <version ClassVersion="14" checksum="448458469"/>
    <version ClassVersion="13" checksum="1679355068"/>
    <version ClassVersion="12" checksum="485663119"/>
@@ -211,7 +223,8 @@
    <version ClassVersion="10" checksum="3963837747"/>
   </class>
 
-  <class name="caf::SRTrueInteraction" ClassVersion="14">
+  <class name="caf::SRTrueInteraction" ClassVersion="15">
+   <version ClassVersion="15" checksum="2744064349"/>
    <version ClassVersion="14" checksum="2387261293"/>
    <version ClassVersion="13" checksum="2387159424"/>
    <version ClassVersion="12" checksum="671928574"/>
@@ -223,7 +236,8 @@
    <version ClassVersion="10" checksum="1609299342"/>
   </class>
 
-  <class name="caf::SRTruthBranch" ClassVersion="11">
+  <class name="caf::SRTruthBranch" ClassVersion="12">
+   <version ClassVersion="12" checksum="3925767433"/>
    <version ClassVersion="11" checksum="1553456992"/>
    <version ClassVersion="10" checksum="2608785459"/>
   </class>
@@ -287,7 +301,9 @@
    <version ClassVersion="10" checksum="3379238512"/>
   </class>
 
-  <class name="caf::SRBNBInfo" ClassVersion="12">
+  <class name="caf::SRBNBInfo" ClassVersion="14">
+   <version ClassVersion="14" checksum="1337994757"/>
+   <version ClassVersion="13" checksum="1689647174"/>
    <version ClassVersion="12" checksum="586440482"/>
    <version ClassVersion="11" checksum="4021053031"/>
    <version ClassVersion="10" checksum="2143749817"/>
@@ -329,8 +345,22 @@
    <version ClassVersion="10" checksum="4159815756"/>
   </class>
 
+  <class name="caf::SRBlip" ClassVersion="11">
+   <version ClassVersion="11" checksum="2976132797"/>
+   <version ClassVersion="10" checksum="238037982"/>
+  </class>
+
+  <class name="caf::SRBlipHitClust" ClassVersion="10">
+   <version ClassVersion="10" checksum="1544666038"/>
+  </class>
+
+  <class name="caf::SRTrueBlip" ClassVersion="10">
+   <version ClassVersion="10" checksum="3711015306"/>
+  </class>
+
   <!--<class name="caf::SRLorentzVector" /> -->
 
+  <class name="std::vector<int>" />
   <class name="std::vector<caf::SRSlice>" />
   <class name="std::vector<caf::SRFakeReco>" />
   <class name="std::vector<caf::SRFakeRecoParticle>" />
@@ -345,6 +375,7 @@
   <class name="std::vector<caf::SRTrueInteraction>" />
   <class name="std::vector<caf::SRMultiverse>" />
   <class name="std::vector<caf::SRTrueParticle>" />
+  <class name="std::vector<caf::SRTrueDeposit>" />
   <class name="std::vector<caf::SRParticleMatch>" />
   <class name="std::vector<caf::SRTrueCaloPoint>" />
   <class name="std::vector<caf::SRCaloPoint>" />
@@ -359,6 +390,9 @@
   <class name="std::vector<caf::SRTrigger>" />
   <class name="std::vector<caf::SRPFP>" />
   <class name="std::vector<caf::SRCVNScore>" />
+  <class name="std::vector<caf::SRBlip>" />
+  <class name="std::vector<caf::SRBlipHitClust>" />
+  <class name="std::vector<caf::SRTrueBlip>" />
 
  <class name="caf::SRCRTHitTruth" ClassVersion="10">
   <version ClassVersion="10" checksum="3618232749"/>
@@ -385,7 +419,8 @@
    <version ClassVersion="10" checksum="2672302824"/>
   </class>
 
-  <class name="caf::SRCorrectedOpFlash" ClassVersion="14">
+  <class name="caf::SRCorrectedOpFlash" ClassVersion="15">
+   <version ClassVersion="15" checksum="2699494482"/>
    <version ClassVersion="14" checksum="2247699110"/>
    <version ClassVersion="13" checksum="3257300089"/>
    <version ClassVersion="12" checksum="1558889595"/>
@@ -464,20 +499,24 @@
   <enum name="caf::g4_process_" ClassVersion="10"/>
   <enum name="caf::ReweightType_t" ClassVersion="10"/>
 
-  <class name="caf::SRParticleDLP" ClassVersion="10">
+  <class name="caf::SRParticleDLP" ClassVersion="11">
+   <version ClassVersion="11" checksum="2781725526"/>
    <version ClassVersion="10" checksum="645076472"/>
   </class>
 
-  <class name="caf::SRParticleTruthDLP" ClassVersion="11">
+  <class name="caf::SRParticleTruthDLP" ClassVersion="12">
+   <version ClassVersion="12" checksum="2966807529"/>
    <version ClassVersion="11" checksum="284698024"/>
    <version ClassVersion="10" checksum="2779095606"/>
   </class>
 
-  <class name="caf::SRInteractionDLP" ClassVersion="10">
+  <class name="caf::SRInteractionDLP" ClassVersion="11">
+   <version ClassVersion="11" checksum="3355535184"/>
    <version ClassVersion="10" checksum="2111034330"/>
   </class>
 
-  <class name="caf::SRInteractionTruthDLP" ClassVersion="11">
+  <class name="caf::SRInteractionTruthDLP" ClassVersion="12">
+   <version ClassVersion="12" checksum="2313435966"/>
    <version ClassVersion="11" checksum="2909471694"/>
    <version ClassVersion="10" checksum="3723117796"/>
   </class>
